@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://c1fbda4l7gh2a"]
+
+[node name="GPUParticles2D" type="GPUParticles2D" unique_id=498225156]
